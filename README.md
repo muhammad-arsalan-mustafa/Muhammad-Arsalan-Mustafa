@@ -1,29 +1,32 @@
 # Hi, I'm Muhammad Arsalan Mustafa 👋
 
-An experienced **Admin, HR, Accounts, and Internal Audit Professional** dedicated to streamlining business operations, ensuring compliance, and building data-driven tracking systems. I leverage technical tools like advanced spreadsheets and cloud platforms to bring operational excellence to remote and on-site teams.
+**Admin, HR & Accounts Professional** focused on operations, financial reporting, and reconciliation across 12+ projects. I streamline business operations, ensure compliance, and build data-driven tracking systems using Advanced Excel and QuickBooks.
+
+- **Location:** Burewala, Punjab, Pakistan
+- **Company:** A&I Developers & Associates (Khushi Villas Group)
+- **Email:** mailmeatarsalan@gmail.com
 
 ---
 
-### 🛠️ Core Capabilities & Tech Stack
-👇
-* **Financial & Data Operations:** Advanced MS Excel (Financial Closings, Reconciliations, Budget Planning, Pivot Tables, XLOOKUP)
-* **HR & Compliance Management:** Government/Regulatory Portals (ZATCA, Qiwa, Mudad, GOSI), Employee Records, Attendance Tracking
-* **Audit & Inventory Control:** Internal Financial Audits, Cost Monitoring, Stock/Unit Inventory Control (Sold vs. Remaining)
-* **Administration:** Office Operations Management, SOP Development, Team Leadership
-### 📂 Featured Portfolio Repositories
-*** 📈 **[Financial-Operations-Templates] A curated collection of anonymized, production-grade Excel sheets designed for automated monthly closings, expense reporting, and financial reconciliations.
-* 📦 **[Inventory-Supply-Chain-Models]:** Examples of warehouse, logbook tracking, and FIFO (First In, First Out) optimization sheets built to prevent stock bottlenecks.
+### 🛠️ Core Capabilities
+
+- **Financial & Data Operations:** Advanced MS Excel (financial closings, reconciliations, budget planning, Pivot Tables, XLOOKUP), QuickBooks, financial reporting
+- **HR & Compliance Management:** Government/regulatory portals (ZATCA, Qiwa, Mudad, GOSI), employee records, attendance tracking
+- **Audit & Inventory Control:** Internal financial audits, cost monitoring, stock/unit inventory control (sold vs. remaining)
+- **Administration:** Office operations management, SOP development, team leadership
+
 ### 💼 Professional Experience Highlights
-👇
-* **Admin & HR Officer** | A&I Developers & Associates *(2022 – Present)*
-  * Managed administrative and financial compliance for 10+ real estate and commercial projects.
-  * Successfully handled corporate portal filings, VAT returns, and coordinated annual audits.Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
-* **Assistant Store In charge** | Zafa Chemie *(2019 – 2022)*
-  * Oversaw raw and packing warehouse logistics under strict QA procedures.
-  * Designed, updated, and implemented standard operational procedures (SOPs).
-  ______________________________
+
+- **Admin & HR Officer | A&I Developers & Associates (Khushi Villas Group) (2022 – Present)**
+  - Managed administrative and financial compliance across 12+ real estate and commercial projects.
+  - Handled corporate portal filings, VAT returns, and coordinated annual audits.
+- **Assistant Store In-charge | Zafa Chemie (2019 – 2022)**
+  - Oversaw raw and packing warehouse logistics under strict QA procedures.
+  - Designed, updated, and implemented standard operating procedures (SOPs).
+
 ### 📬 Connect With Me
-* **Email:** mailmeatarsalan@gmail.com
-* **Location:** Pakistan (Available for Remote Global Roles)
-________________________________
-*"Using structured data and clear documentation to build efficient business workflows."*
+
+- **Email:** mailmeatarsalan@gmail.com
+- **Location:** Burewala, Punjab, Pakistan (available for remote roles)
+
+> Using structured data and clear documentation to build efficient business workflows.
